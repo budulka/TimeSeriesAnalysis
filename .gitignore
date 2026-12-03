@@ -29,3 +29,6 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 *.py[cod]
+
+# LibreOffice lock files
+.~lock.*#
